@@ -87,16 +87,7 @@ def executar_query(sql: str) -> list[dict]:
 
 
 def maiores_vendas(data_inicio: str, data_fim: str, top_n: int = 100) -> list[dict]:
-    """
-    Maiores vendas faturadas (TIPMOV=V, STATUSNOTA=L) num período, já enriquecidas com:
-      - nome do vendedor (TGFVEN)
-      - cidade/UF do cliente (TSICID)
-      - descrição do tipo de operação (TGFOPE) — importante pra filtrar fora
-        bonificação/devolução que também podem cair em TIPMOV='V' dependendo do cadastro
-      - valor de desconto (VLRDESC)
-      - quantidade total de itens da nota (subquery em TGFITE)
-    Datas em 'YYYY-MM-DD'.
-    """
+
     sql = f"""
    SELECT * FROM (
             SELECT
