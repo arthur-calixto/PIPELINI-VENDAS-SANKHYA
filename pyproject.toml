@@ -1,0 +1,23 @@
+[project]
+name = "data-enginer-sankhya"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "arthur-calixto", email = "arthur-calixto@hotmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "apache-airflow>=3.3.0",
+    "pandas>=3.0.3",
+    "psycopg2-binary>=2.9.12",
+    "python-dotenv",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+data-enginer-sankhya = "data_enginer_sankhya:main"
+
+[build-system]
+requires = ["uv_build>=0.11.18,<0.12.0"]
+build-backend = "uv_build"

@@ -1,0 +1,12 @@
+config/.env
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.python-version
+
+# Airflow 
+logs/
+airflow.db
